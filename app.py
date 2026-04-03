@@ -44,6 +44,7 @@ def _build_player_html(
     statuses_json: str,
     animation_key: str,
     max_fhr: int,
+    player_height: int = 760,
 ) -> str:
     """Return the full self-contained HTML/JS animation player string.
 
@@ -68,7 +69,7 @@ def _build_player_html(
   *, *::before, *::after {{ box-sizing: border-box; margin: 0; padding: 0; }}
 
   html, body {{
-    height: 100%;
+    height: {player_height}px;
     overflow: hidden;
     background: #0e1117;
     color: #e2e8f0;
@@ -79,7 +80,7 @@ def _build_player_html(
   #player {{
     display: flex;
     flex-direction: column;
-    height: 100%;
+    height: {player_height}px;
     gap: 5px;
     padding: 4px 0 4px 0;
   }}
@@ -551,7 +552,7 @@ animation_key = (
 )
 
 st.iframe(
-    _build_player_html(frames_json, statuses_json, animation_key, max_fhr),
+    _build_player_html(frames_json, statuses_json, animation_key, max_fhr, _component_height),
     height=_component_height,
 )
 
