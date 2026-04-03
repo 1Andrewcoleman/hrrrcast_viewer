@@ -1,0 +1,582 @@
+{
+  "regions": {
+    "CONUS": {
+      "name": "CONUS",
+      "lat_min": 21.0,
+      "lat_max": 50.0,
+      "lon_min": -130.0,
+      "lon_max": -60.0,
+      "buffer_deg": 1.0
+    },
+    "SE": {
+      "name": "Southeast",
+      "lat_min": 24.5,
+      "lat_max": 37.0,
+      "lon_min": -95.0,
+      "lon_max": -75.0,
+      "buffer_deg": 0.5
+    },
+    "NE": {
+      "name": "Northeast",
+      "lat_min": 37.0,
+      "lat_max": 48.0,
+      "lon_min": -82.0,
+      "lon_max": -66.5,
+      "buffer_deg": 0.5
+    },
+    "NW": {
+      "name": "Northwest",
+      "lat_min": 42.0,
+      "lat_max": 50.0,
+      "lon_min": -125.0,
+      "lon_max": -110.0,
+      "buffer_deg": 0.5
+    },
+    "SW": {
+      "name": "Southwest",
+      "lat_min": 30.0,
+      "lat_max": 42.0,
+      "lon_min": -125.0,
+      "lon_max": -102.0,
+      "buffer_deg": 0.5
+    },
+    "N": {
+      "name": "North",
+      "lat_min": 42.0,
+      "lat_max": 50.0,
+      "lon_min": -125.0,
+      "lon_max": -66.5,
+      "buffer_deg": 0.5
+    },
+    "S": {
+      "name": "South",
+      "lat_min": 24.5,
+      "lat_max": 37.0,
+      "lon_min": -107.0,
+      "lon_max": -75.0,
+      "buffer_deg": 0.5
+    },
+    "E": {
+      "name": "East",
+      "lat_min": 24.5,
+      "lat_max": 48.0,
+      "lon_min": -85.0,
+      "lon_max": -66.5,
+      "buffer_deg": 0.5
+    },
+    "W": {
+      "name": "West",
+      "lat_min": 30.0,
+      "lat_max": 50.0,
+      "lon_min": -125.0,
+      "lon_max": -102.0,
+      "buffer_deg": 0.5
+    },
+    "Midwest": {
+      "name": "Midwest",
+      "lat_min": 36.0,
+      "lat_max": 49.0,
+      "lon_min": -105.0,
+      "lon_max": -80.0,
+      "buffer_deg": 0.5
+    }
+  },
+  "cities": {
+    "New York City": {
+      "name": "New York City, NY",
+      "lat_min": 38.71,
+      "lat_max": 42.71,
+      "lon_min": -75.98,
+      "lon_max": -71.98,
+      "buffer_deg": 0.0
+    },
+    "Los Angeles": {
+      "name": "Los Angeles, CA",
+      "lat_min": 31.95,
+      "lat_max": 35.95,
+      "lon_min": -120.24,
+      "lon_max": -116.24,
+      "buffer_deg": 0.0
+    },
+    "Chicago": {
+      "name": "Chicago, IL",
+      "lat_min": 39.88,
+      "lat_max": 43.88,
+      "lon_min": -89.63,
+      "lon_max": -85.63,
+      "buffer_deg": 0.0
+    },
+    "Houston": {
+      "name": "Houston, TX",
+      "lat_min": 27.76,
+      "lat_max": 31.76,
+      "lon_min": -97.34,
+      "lon_max": -93.34,
+      "buffer_deg": 0.0
+    },
+    "Phoenix": {
+      "name": "Phoenix, AZ",
+      "lat_min": 31.45,
+      "lat_max": 35.45,
+      "lon_min": -114.07,
+      "lon_max": -110.07,
+      "buffer_deg": 0.0
+    },
+    "Philadelphia": {
+      "name": "Philadelphia, PA",
+      "lat_min": 37.95,
+      "lat_max": 41.95,
+      "lon_min": -77.16,
+      "lon_max": -73.16,
+      "buffer_deg": 0.0
+    },
+    "San Antonio": {
+      "name": "San Antonio, TX",
+      "lat_min": 27.42,
+      "lat_max": 31.42,
+      "lon_min": -100.49,
+      "lon_max": -96.49,
+      "buffer_deg": 0.0
+    },
+    "San Diego": {
+      "name": "San Diego, CA",
+      "lat_min": 30.72,
+      "lat_max": 34.72,
+      "lon_min": -119.16,
+      "lon_max": -115.16,
+      "buffer_deg": 0.0
+    },
+    "Dallas": {
+      "name": "Dallas, TX",
+      "lat_min": 30.78,
+      "lat_max": 34.78,
+      "lon_min": -98.78,
+      "lon_max": -94.78,
+      "buffer_deg": 0.0
+    },
+    "Austin": {
+      "name": "Austin, TX",
+      "lat_min": 28.26,
+      "lat_max": 32.26,
+      "lon_min": -99.74,
+      "lon_max": -95.74,
+      "buffer_deg": 0.0
+    },
+    "San Francisco": {
+      "name": "San Francisco, CA",
+      "lat_min": 35.78,
+      "lat_max": 39.78,
+      "lon_min": -124.42,
+      "lon_max": -120.42,
+      "buffer_deg": 0.0
+    },
+    "Seattle": {
+      "name": "Seattle, WA",
+      "lat_min": 45.60,
+      "lat_max": 49.60,
+      "lon_min": -124.33,
+      "lon_max": -120.33,
+      "buffer_deg": 0.0
+    },
+    "Portland": {
+      "name": "Portland, OR",
+      "lat_min": 43.52,
+      "lat_max": 47.52,
+      "lon_min": -124.68,
+      "lon_max": -120.68,
+      "buffer_deg": 0.0
+    },
+    "Denver": {
+      "name": "Denver, CO",
+      "lat_min": 37.74,
+      "lat_max": 41.74,
+      "lon_min": -106.99,
+      "lon_max": -102.99,
+      "buffer_deg": 0.0
+    },
+    "Minneapolis": {
+      "name": "Minneapolis, MN",
+      "lat_min": 42.98,
+      "lat_max": 46.98,
+      "lon_min": -95.26,
+      "lon_max": -91.26,
+      "buffer_deg": 0.0
+    },
+    "Kansas City": {
+      "name": "Kansas City, MO",
+      "lat_min": 37.10,
+      "lat_max": 41.10,
+      "lon_min": -96.57,
+      "lon_max": -92.57,
+      "buffer_deg": 0.0
+    },
+    "St. Louis": {
+      "name": "St. Louis, MO",
+      "lat_min": 36.62,
+      "lat_max": 40.62,
+      "lon_min": -92.20,
+      "lon_max": -88.20,
+      "buffer_deg": 0.0
+    },
+    "Detroit": {
+      "name": "Detroit, MI",
+      "lat_min": 40.33,
+      "lat_max": 44.33,
+      "lon_min": -85.08,
+      "lon_max": -81.08,
+      "buffer_deg": 0.0
+    },
+    "Cleveland": {
+      "name": "Cleveland, OH",
+      "lat_min": 39.50,
+      "lat_max": 43.50,
+      "lon_min": -83.69,
+      "lon_max": -79.69,
+      "buffer_deg": 0.0
+    },
+    "Indianapolis": {
+      "name": "Indianapolis, IN",
+      "lat_min": 37.77,
+      "lat_max": 41.77,
+      "lon_min": -88.16,
+      "lon_max": -84.16,
+      "buffer_deg": 0.0
+    },
+    "Nashville": {
+      "name": "Nashville, TN",
+      "lat_min": 34.17,
+      "lat_max": 38.17,
+      "lon_min": -88.78,
+      "lon_max": -84.78,
+      "buffer_deg": 0.0
+    },
+    "Memphis": {
+      "name": "Memphis, TN",
+      "lat_min": 33.05,
+      "lat_max": 37.05,
+      "lon_min": -91.99,
+      "lon_max": -87.99,
+      "buffer_deg": 0.0
+    },
+    "Atlanta": {
+      "name": "Atlanta, GA",
+      "lat_min": 31.75,
+      "lat_max": 35.75,
+      "lon_min": -86.36,
+      "lon_max": -82.36,
+      "buffer_deg": 0.0
+    },
+    "Charlotte": {
+      "name": "Charlotte, NC",
+      "lat_min": 33.23,
+      "lat_max": 37.23,
+      "lon_min": -82.84,
+      "lon_max": -78.84,
+      "buffer_deg": 0.0
+    },
+    "Raleigh": {
+      "name": "Raleigh, NC",
+      "lat_min": 33.64,
+      "lat_max": 37.64,
+      "lon_min": -80.64,
+      "lon_max": -76.64,
+      "buffer_deg": 0.0
+    },
+    "Jacksonville": {
+      "name": "Jacksonville, FL",
+      "lat_min": 28.35,
+      "lat_max": 32.35,
+      "lon_min": -83.66,
+      "lon_max": -79.66,
+      "buffer_deg": 0.0
+    },
+    "Miami": {
+      "name": "Miami, FL",
+      "lat_min": 23.77,
+      "lat_max": 27.77,
+      "lon_min": -82.19,
+      "lon_max": -78.19,
+      "buffer_deg": 0.0
+    },
+    "Tampa": {
+      "name": "Tampa, FL",
+      "lat_min": 25.95,
+      "lat_max": 29.95,
+      "lon_min": -84.46,
+      "lon_max": -80.46,
+      "buffer_deg": 0.0
+    },
+    "Orlando": {
+      "name": "Orlando, FL",
+      "lat_min": 26.54,
+      "lat_max": 30.54,
+      "lon_min": -83.38,
+      "lon_max": -79.38,
+      "buffer_deg": 0.0
+    },
+    "New Orleans": {
+      "name": "New Orleans, LA",
+      "lat_min": 27.95,
+      "lat_max": 31.95,
+      "lon_min": -92.07,
+      "lon_max": -88.07,
+      "buffer_deg": 0.0
+    },
+    "Birmingham": {
+      "name": "Birmingham, AL",
+      "lat_min": 31.52,
+      "lat_max": 35.52,
+      "lon_min": -88.81,
+      "lon_max": -84.81,
+      "buffer_deg": 0.0
+    },
+    "Washington DC": {
+      "name": "Washington, DC",
+      "lat_min": 36.91,
+      "lat_max": 40.91,
+      "lon_min": -79.04,
+      "lon_max": -75.04,
+      "buffer_deg": 0.0
+    },
+    "Baltimore": {
+      "name": "Baltimore, MD",
+      "lat_min": 37.27,
+      "lat_max": 41.27,
+      "lon_min": -78.62,
+      "lon_max": -74.62,
+      "buffer_deg": 0.0
+    },
+    "Boston": {
+      "name": "Boston, MA",
+      "lat_min": 40.36,
+      "lat_max": 44.36,
+      "lon_min": -73.06,
+      "lon_max": -69.06,
+      "buffer_deg": 0.0
+    },
+    "Pittsburgh": {
+      "name": "Pittsburgh, PA",
+      "lat_min": 38.44,
+      "lat_max": 42.44,
+      "lon_min": -81.99,
+      "lon_max": -77.99,
+      "buffer_deg": 0.0
+    },
+    "Columbus": {
+      "name": "Columbus, OH",
+      "lat_min": 37.96,
+      "lat_max": 41.96,
+      "lon_min": -84.99,
+      "lon_max": -80.99,
+      "buffer_deg": 0.0
+    },
+    "Cincinnati": {
+      "name": "Cincinnati, OH",
+      "lat_min": 37.10,
+      "lat_max": 41.10,
+      "lon_min": -86.51,
+      "lon_max": -82.51,
+      "buffer_deg": 0.0
+    },
+    "Milwaukee": {
+      "name": "Milwaukee, WI",
+      "lat_min": 41.04,
+      "lat_max": 45.04,
+      "lon_min": -89.87,
+      "lon_max": -85.87,
+      "buffer_deg": 0.0
+    },
+    "Oklahoma City": {
+      "name": "Oklahoma City, OK",
+      "lat_min": 33.47,
+      "lat_max": 37.47,
+      "lon_min": -99.52,
+      "lon_max": -95.52,
+      "buffer_deg": 0.0
+    },
+    "Tulsa": {
+      "name": "Tulsa, OK",
+      "lat_min": 34.10,
+      "lat_max": 38.10,
+      "lon_min": -97.94,
+      "lon_max": -93.94,
+      "buffer_deg": 0.0
+    },
+    "Omaha": {
+      "name": "Omaha, NE",
+      "lat_min": 39.26,
+      "lat_max": 43.26,
+      "lon_min": -97.94,
+      "lon_max": -93.94,
+      "buffer_deg": 0.0
+    },
+    "Wichita": {
+      "name": "Wichita, KS",
+      "lat_min": 35.69,
+      "lat_max": 39.69,
+      "lon_min": -99.33,
+      "lon_max": -95.33,
+      "buffer_deg": 0.0
+    },
+    "Las Vegas": {
+      "name": "Las Vegas, NV",
+      "lat_min": 34.17,
+      "lat_max": 38.17,
+      "lon_min": -117.14,
+      "lon_max": -113.14,
+      "buffer_deg": 0.0
+    },
+    "Salt Lake City": {
+      "name": "Salt Lake City, UT",
+      "lat_min": 38.76,
+      "lat_max": 42.76,
+      "lon_min": -113.89,
+      "lon_max": -109.89,
+      "buffer_deg": 0.0
+    },
+    "Albuquerque": {
+      "name": "Albuquerque, NM",
+      "lat_min": 33.05,
+      "lat_max": 37.05,
+      "lon_min": -108.55,
+      "lon_max": -104.55,
+      "buffer_deg": 0.0
+    },
+    "Boise": {
+      "name": "Boise, ID",
+      "lat_min": 41.62,
+      "lat_max": 45.62,
+      "lon_min": -118.21,
+      "lon_max": -114.21,
+      "buffer_deg": 0.0
+    },
+    "Billings": {
+      "name": "Billings, MT",
+      "lat_min": 43.79,
+      "lat_max": 47.79,
+      "lon_min": -110.47,
+      "lon_max": -106.47,
+      "buffer_deg": 0.0
+    },
+    "Fargo": {
+      "name": "Fargo, ND",
+      "lat_min": 44.77,
+      "lat_max": 48.77,
+      "lon_min": -98.79,
+      "lon_max": -94.79,
+      "buffer_deg": 0.0
+    },
+    "Sioux Falls": {
+      "name": "Sioux Falls, SD",
+      "lat_min": 41.59,
+      "lat_max": 45.59,
+      "lon_min": -98.73,
+      "lon_max": -94.73,
+      "buffer_deg": 0.0
+    },
+    "Des Moines": {
+      "name": "Des Moines, IA",
+      "lat_min": 39.59,
+      "lat_max": 43.59,
+      "lon_min": -95.58,
+      "lon_max": -91.58,
+      "buffer_deg": 0.0
+    },
+    "Little Rock": {
+      "name": "Little Rock, AR",
+      "lat_min": 32.72,
+      "lat_max": 36.72,
+      "lon_min": -94.17,
+      "lon_max": -90.17,
+      "buffer_deg": 0.0
+    },
+    "Jackson": {
+      "name": "Jackson, MS",
+      "lat_min": 30.30,
+      "lat_max": 34.30,
+      "lon_min": -92.30,
+      "lon_max": -88.30,
+      "buffer_deg": 0.0
+    },
+    "Louisville": {
+      "name": "Louisville, KY",
+      "lat_min": 36.17,
+      "lat_max": 40.17,
+      "lon_min": -87.69,
+      "lon_max": -83.69,
+      "buffer_deg": 0.0
+    },
+    "Richmond": {
+      "name": "Richmond, VA",
+      "lat_min": 35.53,
+      "lat_max": 39.53,
+      "lon_min": -79.47,
+      "lon_max": -75.47,
+      "buffer_deg": 0.0
+    },
+    "Charleston": {
+      "name": "Charleston, SC",
+      "lat_min": 30.78,
+      "lat_max": 34.78,
+      "lon_min": -81.93,
+      "lon_max": -77.93,
+      "buffer_deg": 0.0
+    },
+    "Savannah": {
+      "name": "Savannah, GA",
+      "lat_min": 30.06,
+      "lat_max": 34.06,
+      "lon_min": -83.08,
+      "lon_max": -79.08,
+      "buffer_deg": 0.0
+    },
+    "Buffalo": {
+      "name": "Buffalo, NY",
+      "lat_min": 40.89,
+      "lat_max": 44.89,
+      "lon_min": -80.84,
+      "lon_max": -76.84,
+      "buffer_deg": 0.0
+    },
+    "Hartford": {
+      "name": "Hartford, CT",
+      "lat_min": 39.77,
+      "lat_max": 43.77,
+      "lon_min": -74.69,
+      "lon_max": -70.69,
+      "buffer_deg": 0.0
+    },
+    "El Paso": {
+      "name": "El Paso, TX",
+      "lat_min": 29.76,
+      "lat_max": 33.76,
+      "lon_min": -108.42,
+      "lon_max": -104.42,
+      "buffer_deg": 0.0
+    },
+    "Tucson": {
+      "name": "Tucson, AZ",
+      "lat_min": 30.24,
+      "lat_max": 34.24,
+      "lon_min": -112.72,
+      "lon_max": -108.72,
+      "buffer_deg": 0.0
+    },
+    "Anchorage": {
+      "name": "Anchorage, AK",
+      "lat_min": 59.13,
+      "lat_max": 63.13,
+      "lon_min": -151.87,
+      "lon_max": -147.87,
+      "buffer_deg": 0.0
+    },
+    "Honolulu": {
+      "name": "Honolulu, HI",
+      "lat_min": 19.32,
+      "lat_max": 23.32,
+      "lon_min": -159.81,
+      "lon_max": -155.81,
+      "buffer_deg": 0.0
+    }
+  }
+}

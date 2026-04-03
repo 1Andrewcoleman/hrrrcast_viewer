@@ -1,0 +1,286 @@
+[
+  {
+    "id": "temp-nws",
+    "name": "NWS Temperature",
+    "type": "sequential",
+    "colors": [
+      "#F8FAFF", "#E8F2FC", "#D4E7F8", "#C0DAF2", "#A8CBEA",
+      "#90BADC", "#7BAACE", "#6899BF", "#5788AE", "#1C2D6B",
+      "#1F3878", "#234688", "#3A618C", "#2D6B80", "#2E7070",
+      "#4A7A5A", "#7A8840", "#AAAA30", "#C8A020", "#CC7818",
+      "#C04830", "#AE2A50", "#921828", "#760E14", "#5C0A0A"
+    ]
+  },
+  {
+    "id": "thermo-classic",
+    "name": "ThermClassic",
+    "type": "diverging",
+    "colors": [
+      "#053061", "#2166ac", "#4393c3", "#92c5de", "#d1e5f0",
+      "#f7f7f7",
+      "#fddbc7", "#f4a582", "#d6604d", "#b2182b", "#67001f"
+    ]
+  },
+  {
+    "id": "pysteps-default",
+    "name": "pysteps Default",
+    "type": "sequential",
+    "colors": [
+      "#9C7E94", "#640064", "#AF00AF", "#DC00DC", "#3232C8",
+      "#0064FF", "#009696", "#00C832", "#64FF00", "#96FF00",
+      "#C8FF00", "#FFFF00", "#FFC800", "#FFA000", "#FF7D00",
+      "#E11900"
+    ]
+  },
+  {
+    "id": "pysteps-bom-rf3",
+    "name": "pysteps BOM-RF3",
+    "type": "sequential",
+    "colors": [
+      "#FFFFFF", "#F5F5FF", "#B4B4FF", "#7878FF", "#1414FF",
+      "#00D8C3", "#009690", "#006666", "#FFFF00", "#FFC800",
+      "#FF9600", "#FF6400", "#FF0000", "#C80000", "#780000",
+      "#280000"
+    ]
+  },
+  {
+    "id": "eccharts-precipitation",
+    "name": "ECMWF Precipitation",
+    "type": "sequential",
+    "colors": [
+      "#FFFFFF", "#E0F0FF", "#A8D8EA", "#7DC4E0", "#50B0D0",
+      "#2090B0", "#006890", "#004870", "#206840", "#40A030",
+      "#70C020", "#A8D818", "#D0E810", "#F0F000", "#F8C800",
+      "#F09000", "#E06820", "#C84020", "#A02020", "#701010"
+    ]
+  },
+  {
+    "id": "precip-tropical-burst",
+    "name": "Tropical Burst",
+    "type": "sequential",
+    "colors": [
+      "#FEFCF3", "#DBEFDA", "#B7E0C1", "#7CD1BA", "#00BFC3",
+      "#00A5CA", "#2485D0", "#4967D4", "#6F3BBA", "#970094"
+    ]
+  },
+  {
+    "id": "rain-blues",
+    "name": "Rain Blues",
+    "type": "sequential",
+    "colors": [
+      "#f7fbff", "#deebf7", "#c6dbef", "#9ecae1", "#6baed6",
+      "#4292c6", "#2171b5", "#08519c", "#08306b"
+    ]
+  },
+  {
+    "id": "wind-speed",
+    "name": "Wind Speed",
+    "type": "sequential",
+    "colors": [
+      "#f5f5f5", "#d9e8f5", "#a8cce8", "#74aadc", "#4685c4",
+      "#2f60a8", "#1e3f82", "#150f5c", "#0b0030"
+    ]
+  },
+  {
+    "id": "storm-alert",
+    "name": "Storm Alert",
+    "type": "sequential",
+    "colors": [
+      "#ffffcc", "#ffeda0", "#fed976", "#feb24c", "#fd8d3c",
+      "#fc4e2a", "#e31a1c", "#bd0026", "#800026", "#4a0066"
+    ]
+  },
+  {
+    "id": "eccharts-cape-10",
+    "name": "ECMWF CAPE (10)",
+    "type": "sequential",
+    "colors": [
+      "#FFFFFF", "#FFFACC", "#FFEB80", "#FFD133", "#FFAD00",
+      "#FF8000", "#FA4C00", "#E61A00", "#BF001A", "#8C0033"
+    ]
+  },
+  {
+    "id": "eccharts-z500-contour",
+    "name": "ECMWF Geopotential 500 hPa (11)",
+    "type": "sequential",
+    "colors": [
+      "#000099", "#0033CC", "#3380F2", "#99CCFF", "#E6F2FF",
+      "#FFFFFF",
+      "#FFF2E6", "#FFB280", "#FF4C1A", "#CC0000", "#8C0000"
+    ]
+  },
+  {
+    "id": "eccharts-grey-20",
+    "name": "ECMWF Cloud Cover Grey (20)",
+    "type": "sequential",
+    "colors": [
+      "#FFFFFF", "#F2F2F2", "#E6E6E6", "#D9D9D9", "#CCCCCC",
+      "#BFBFBF", "#B2B2B2", "#A6A6A6", "#999999", "#8C8C8C",
+      "#808080", "#737373", "#666666", "#595959", "#4C4C4C",
+      "#404040", "#333333", "#262626", "#1A1A1A", "#0D0D0D"
+    ]
+  },
+  {
+    "id": "relative-humidity",
+    "name": "RH Classic",
+    "type": "diverging",
+    "colors": [
+      "#7f3b08", "#b35806", "#e08214", "#fdb863", "#fee0b6",
+      "#f7f7f7",
+      "#d8daeb", "#b2abd2", "#8073ac", "#542788", "#2d004b"
+    ]
+  },
+  {
+    "id": "eccharts-green-blue-12",
+    "name": "ECMWF Green-Blue Humidity (12)",
+    "type": "sequential",
+    "colors": [
+      "#FFFFB2", "#D9F299", "#B2E680", "#80D966", "#4CCC66",
+      "#1ABF73", "#00B28C", "#009EA6", "#0085BF", "#0066CC",
+      "#0040D1", "#001ABF"
+    ]
+  },
+  {
+    "id": "precip-mist-violet",
+    "name": "Mist & Violet",
+    "type": "sequential",
+    "colors": [
+      "#FFFFFF", "#F1F5E4", "#D4E9CA", "#BBE0CE", "#B0CCD7",
+      "#A9B9D3", "#A497CC", "#9271A0", "#42234D"
+    ]
+  },
+  {
+    "id": "snowfall",
+    "name": "Snowfall",
+    "type": "sequential",
+    "colors": [
+      "#f8f9ff", "#dce4f5", "#b9caeb", "#8aaad7", "#5b84bc",
+      "#3060a0", "#1a3e7a", "#0b2557", "#040f33"
+    ]
+  },
+  {
+    "id": "eccharts-probability-10",
+    "name": "ECMWF Probability (10)",
+    "type": "sequential",
+    "colors": [
+      "#FFFFFF", "#FFFFCC", "#FFF299", "#FFE066", "#FFC733",
+      "#FFA600", "#FF7A00", "#F24700", "#D91400", "#A60000"
+    ]
+  },
+  {
+    "id": "crameri-vik",
+    "name": "Vik",
+    "type": "diverging",
+    "colors": [
+      "#011462", "#106294", "#A7C9DA", "#E8E1DD", "#CDB7B6",
+      "#935B5E", "#5B020A"
+    ]
+  },
+  {
+    "id": "crameri-batlow",
+    "name": "Batlow",
+    "type": "sequential",
+    "colors": [
+      "#031C5A", "#185562", "#577647", "#9A915B", "#CAAEAA",
+      "#F8CAF6"
+    ]
+  },
+  {
+    "id": "cin-custom",
+    "name": "Convective Inhibition (CIN)",
+    "type": "sequential",
+    "colors": [
+      "#FFFFCC", "#FFEDA0", "#FED976", "#FEB24C", "#FD8D3C",
+      "#FC4E2A", "#E31A1C", "#CC0020", "#A00026", "#800026"
+    ]
+  },
+  {
+    "id": "visibility-custom",
+    "name": "Visibility",
+    "type": "sequential",
+    "colors": [
+      "#1A1A1A", "#333333", "#4D4D4D", "#666666", "#808080",
+      "#999999", "#A6CEE3", "#C1DBE8", "#DDE9F0", "#F7F7F7"
+    ]
+  },
+  {
+    "id": "pressure-custom",
+    "name": "Sea Level Pressure",
+    "type": "sequential",
+    "colors": [
+      "#4A1486", "#6A1FA0", "#2171B5", "#3E8EC4", "#67ADD4",
+      "#41AB5D", "#78C679", "#ADDD8E", "#FED976", "#FEB24C",
+      "#FD8D3C", "#E31A1C"
+    ]
+  },
+  {
+    "id": "vvel-custom",
+    "name": "Vertical Velocity",
+    "type": "diverging",
+    "colors": [
+      "#08519C", "#3182BD", "#6BAED6", "#BDD7E7",
+      "#F7F7F7",
+      "#FCBBA1", "#FC9272", "#EF3B2C", "#99000D"
+    ]
+  },
+  {
+    "id": "helicity-custom",
+    "name": "Storm-Relative Helicity",
+    "type": "sequential",
+    "colors": [
+      "#F0F0F0", "#D9D9D9", "#BCBDDC", "#9E9AC8", "#807DBA",
+      "#6A51A3", "#54278F", "#FD8D3C", "#E6550D", "#BD0026"
+    ]
+  },
+  {
+    "id": "vorticity-custom",
+    "name": "Relative Vorticity",
+    "type": "diverging",
+    "colors": [
+      "#053061", "#2166AC", "#4393C3", "#92C5DE",
+      "#F7F7F7",
+      "#F4A582", "#D6604D", "#B2182B", "#67001F"
+    ]
+  },
+  {
+    "id": "shear-custom",
+    "name": "Wind Shear",
+    "type": "diverging",
+    "colors": [
+      "#C51B7D", "#DE77AE", "#F1B6DA",
+      "#F5F5F5",
+      "#80CDC1", "#35978F", "#01665E"
+    ]
+  },
+  {
+    "id": "wind-component-custom",
+    "name": "U/V Wind Component",
+    "type": "diverging",
+    "colors": [
+      "#2166AC", "#67A9CF", "#D1E5F0",
+      "#F7F7F7",
+      "#FDDBC7", "#EF8A62", "#B2182B"
+    ]
+  },
+  {
+    "id": "categorical-custom",
+    "name": "Categorical (Green Scale)",
+    "type": "sequential",
+    "colors": ["#F7F7F7", "#74C476", "#238B45"]
+  },
+  {
+    "id": "land-custom",
+    "name": "Land/Sea Mask",
+    "type": "qualitative",
+    "colors": ["#4292C6", "#A1D99B", "#41AB5D"]
+  },
+  {
+    "id": "freezing-level-custom",
+    "name": "Freezing Level / Ceiling Height",
+    "type": "sequential",
+    "colors": [
+      "#238443", "#41AB5D", "#78C679", "#FEB24C",
+      "#FD8D3C", "#E31A1C", "#BD0026", "#7A0177"
+    ]
+  }
+]
