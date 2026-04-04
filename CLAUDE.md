@@ -6,7 +6,7 @@ This file gives Claude Code the context needed to work effectively in this codeb
 
 ## What this project is
 
-A Streamlit dashboard for browsing NOAA HRRRCast ensemble weather forecasts. Data lives in a public S3 bucket as GRIB2 files. The app fetches only the needed GRIB2 message via HTTP byte-range requests, renders it to a matplotlib/cartopy map, and animates all forecast hours through a JavaScript player injected into the page via `st.iframe`.
+A Streamlit dashboard for browsing NOAA HRRRCast ensemble weather forecasts. Data lives in a public S3 bucket as GRIB2 files. The app fetches only the needed GRIB2 message via HTTP byte-range requests, renders it to a matplotlib/cartopy map, and animates all forecast hours through a JavaScript player injected into the page via `streamlit.components.v1.html()`.
 
 ---
 
@@ -14,7 +14,7 @@ A Streamlit dashboard for browsing NOAA HRRRCast ensemble weather forecasts. Dat
 
 | Layer | Library |
 |-------|---------|
-| UI | Streamlit ≥ 1.30 (`st.iframe` for JS player) |
+| UI | Streamlit ≥ 1.30 (`components.v1.html` for JS player) |
 | Data fetch | `requests` (HTTP Range header against S3) |
 | GRIB2 decode | `cfgrib` + `xarray` (via temp `.grib2` file) |
 | Map rendering | `matplotlib` + `cartopy` (Agg backend) |
@@ -27,7 +27,7 @@ A Streamlit dashboard for browsing NOAA HRRRCast ensemble weather forecasts. Dat
 ## Repository layout
 
 ```
-app.py                    # Entry point: sidebar, progress bar, st.iframe injection
+app.py                    # Entry point: sidebar, progress bar, components.html injection
 config/
   regions.json            # Nested: {"regions": {...}, "cities": {...}}
   variables.json          # Keyed by "GRIB_VAR:level", ~100+ entries
@@ -48,7 +48,7 @@ lib/
 ## Critical design constraints
 
 ### 1. Animation must never trigger a Streamlit rerun
-Streamlit re-executes the entire Python script on every widget interaction. Any frame-advance that touches Python = visible blink. The entire animation loop runs in JavaScript inside an `st.iframe` with no communication back to Python. `render_all_frames()` is called **once** per sidebar selection, producing a `list[str | None]` of base64-encoded JPEG strings that are JSON-dumped into the HTML template.
+Streamlit re-executes the entire Python script on every widget interaction. Any frame-advance that touches Python = visible blink. The entire animation loop runs in JavaScript inside a `components.v1.html()` iframe with no communication back to Python. `render_all_frames()` is called **once** per sidebar selection, producing a `list[str | None]` of base64-encoded JPEG strings that are JSON-dumped into the HTML template.
 
 ### 2. Never use `ListedColormap` for temperature or continuous-field palettes
 `ListedColormap` quantizes colors into discrete steps. At 3 km resolution the result is posterized with large solid-color blocks. **Always use `LinearSegmentedColormap.from_list()`** regardless of palette length. See `lib/colormap_factory.py` — the old `if len >= 20: ListedColormap` branch was removed.
@@ -67,8 +67,8 @@ return base64.b64encode(buf_jpg.read()).decode("ascii")
 ```
 **Never** call `fig.savefig(format='jpeg', quality=...)` directly.
 
-### 4. `st.iframe` not `st.components.v1.html`
-`st.components.v1.html` was deprecated in Streamlit 1.56. Use `st.iframe(html_string, height=N)`. `st.iframe` auto-detects raw HTML strings; no src URL needed.
+### 4. Use `streamlit.components.v1.html()` for the JS player iframe
+`st.iframe()` hardcodes `scrolling=True` in its protobuf, which causes the frontend IFrame component to skip setting an explicit height/overflow on the `<iframe>` element — the element falls back to `height: 100%` and relies on the Streamlit block container resolving correctly. In practice this breaks the player layout (status bar disappears). `st.components.v1.html(html, height=N)` sets `scrolling=False`, which gives predictable fixed-height rendering. Although deprecated in Streamlit 1.56, it still works and is the correct choice for self-contained HTML/JS players that need a fixed pixel height.
 
 ### 5. Widget `key=` ownership conflict
 If a Streamlit widget is given a `key=` parameter, Streamlit owns that session_state key and will **override** any programmatic `st.session_state[key] = ...` assignment. This was the root cause of the original broken animation (fhr slider refused to update). In the current JS-player architecture there are no animation-related Streamlit widgets at all, so this is no longer a risk — but avoid using `key=` on any widget you also need to update programmatically.
@@ -194,7 +194,7 @@ Lines 15–36:   Imports (no components.v1, no datetime, no load_regions)
 Lines 38–379:  _build_player_html() — self-contained HTML/CSS/JS player
 Lines 382–401: st.set_page_config + CSS injection
 Lines 403–490: Sidebar controls (date, cycle, member, region, category, variable)
-Lines 491–559: Main area (warning banner, frame rendering loop, st.iframe injection)
+Lines 491–561: Main area (warning banner, frame rendering loop, components.html injection)
 ```
 
 `_build_player_html()` **must remain defined before any `st.*` call** that could trigger Python execution. Keep it above `st.set_page_config`.

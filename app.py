@@ -8,9 +8,9 @@ Animation architecture:
   All forecast-hour frames are pre-rendered to JPEG base64 strings (each
   independently cached by @st.cache_data in lib/frame_renderer.py) and
   passed as a JSON array to a self-contained HTML/JS player injected via
-  st.components.v1.html().  JavaScript swaps img.src in-place — one element,
-  never removed from the DOM — producing blink-free, GIF-smooth animation
-  with zero Streamlit reruns during playback.
+  streamlit.components.v1.html().  JavaScript swaps img.src in-place — one
+  element, never removed from the DOM — producing blink-free, GIF-smooth
+  animation with zero Streamlit reruns during playback.
 """
 
 import json
@@ -18,6 +18,7 @@ import json
 import matplotlib
 matplotlib.use("Agg")
 import streamlit as st
+import streamlit.components.v1 as components
 from lib.frame_renderer import build_status_strings, render_all_frames
 from lib.region_manager import get_region_groups
 from lib.run_detection import (
@@ -65,14 +66,16 @@ def _build_player_html(
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
 <style>
   *, *::before, *::after {{ box-sizing: border-box; margin: 0; padding: 0; }}
 
   html, body {{
     height: {player_height}px;
     overflow: hidden;
-    background: #0e1117;
-    color: #e2e8f0;
+    background: #0e1117 !important;
+    color: #e2e8f0 !important;
+    color-scheme: dark;
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
     font-size: 13px;
   }}
@@ -88,13 +91,13 @@ def _build_player_html(
   /* ---- Status bar ---- */
   #status-bar {{
     flex-shrink: 0;
-    background: #1a1f2e;
+    background: #1a1f2e !important;
     border: 1px solid #2d3748;
     border-radius: 6px;
     padding: 6px 14px;
     font-family: 'Consolas', 'Courier New', monospace;
     font-size: 12px;
-    color: #cbd5e0;
+    color: #e2e8f0 !important;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -149,10 +152,10 @@ def _build_player_html(
 
   .ctrl-btn {{
     flex-shrink: 0;
-    background: #2d3748;
+    background: #2d3748 !important;
     border: 1px solid #4a5568;
     border-radius: 6px;
-    color: #e2e8f0;
+    color: #e2e8f0 !important;
     font-size: 15px;
     cursor: pointer;
     padding: 5px 10px;
@@ -162,19 +165,19 @@ def _build_player_html(
     user-select: none;
     -webkit-user-select: none;
   }}
-  .ctrl-btn:hover  {{ background: #3d4f6b; }}
-  .ctrl-btn:active {{ background: #4a617e; }}
+  .ctrl-btn:hover  {{ background: #3d4f6b !important; }}
+  .ctrl-btn:active {{ background: #4a617e !important; }}
   .ctrl-btn:disabled {{
     opacity: 0.3;
     cursor: default;
-    background: #2d3748;
+    background: #2d3748 !important;
   }}
 
   #fhr-label {{
     flex-shrink: 0;
     font-weight: 700;
     font-size: 15px;
-    color: #e2e8f0;
+    color: #e2e8f0 !important;
     min-width: 50px;
     text-align: center;
     font-family: 'Consolas', 'Courier New', monospace;
@@ -199,7 +202,7 @@ def _build_player_html(
 
   #speed-label {{
     flex-shrink: 0;
-    color: #718096;
+    color: #718096 !important;
     font-size: 11px;
     white-space: nowrap;
   }}
@@ -213,7 +216,7 @@ def _build_player_html(
 
   #speed-value {{
     flex-shrink: 0;
-    color: #a0aec0;
+    color: #a0aec0 !important;
     font-size: 11px;
     min-width: 38px;
     text-align: right;
@@ -221,7 +224,7 @@ def _build_player_html(
 
   #kbd-hint {{
     flex-shrink: 0;
-    color: #4a5568;
+    color: #4a5568 !important;
     font-size: 10px;
     white-space: nowrap;
     padding-left: 4px;
@@ -551,7 +554,7 @@ animation_key = (
     f"{sel_date}_{sel_cycle}_{sel_member}_{sel_var_key}_{sel_region}"
 )
 
-st.iframe(
+components.html(
     _build_player_html(frames_json, statuses_json, animation_key, max_fhr, _component_height),
     height=_component_height,
 )
